@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="speed_normal">#1565C0</color>
+    <color name="warning_red">#D32F2F</color>
+    <color name="warning_amber">#F57C00</color>
+    <color name="trip_green">#2E7D32</color>
+
+    <!-- Bottom Navigation Colors -->
+    <color name="bottom_nav_color">#1565C0</color>
+    <color name="bottom_nav_icon_tint">#FFFFFF</color>
+    <color name="bottom_nav_text_color">#FFFFFF</color>
+
+    <!-- Bottom Navigation Selected/Unselected States -->
+    <color name="bottom_nav_selected">#FFD700</color>
+    <color name="bottom_nav_unselected">#B3E5FC</color>
+</resources>
+

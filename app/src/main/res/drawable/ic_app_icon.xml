@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="192dp"
+    android:viewportWidth="192"
+    android:viewportHeight="192">
+
+    <!-- Background -->
+    <path
+        android:pathData="M0,0h192v192h-192z"
+        android:fillColor="#1565C0" />
+
+    <!-- Car body -->
+    <path
+        android:pathData="M48,100c0,-6 5,-12 12,-12h64c7,0 12,6 12,12v28c0,2 -2,4 -4,4h-80c-2,0 -4,-2 -4,-4z"
+        android:fillColor="#FFD700" />
+
+    <!-- Car roof -->
+    <path
+        android:pathData="M68,82c0,-3 2,-6 6,-6h36c4,0 6,3 6,6v14h-48z"
+        android:fillColor="#FFD700" />
+
+    <!-- Left wheel -->
+    <path
+        android:pathData="M68,136 m-10,0 a 10,10 0 1,1 20,0 a 10,10 0 1,1 -20,0"
+        android:fillColor="#2C3E50" />
+
+    <!-- Right wheel -->
+    <path
+        android:pathData="M124,136 m-10,0 a 10,10 0 1,1 20,0 a 10,10 0 1,1 -20,0"
+        android:fillColor="#2C3E50" />
+
+    <!-- Left wheel rim -->
+    <path
+        android:pathData="M68,136 m-6,0 a 6,6 0 1,1 12,0 a 6,6 0 1,1 -12,0"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Right wheel rim -->
+    <path
+        android:pathData="M124,136 m-6,0 a 6,6 0 1,1 12,0 a 6,6 0 1,1 -12,0"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Speedometer gauge background -->
+    <path
+        android:pathData="M96,56 m-14,0 a 14,14 0 1,1 28,0 a 14,14 0 1,1 -28,0"
+        android:fillColor="#FF6B6B" />
+
+    <!-- Speedometer needle -->
+    <path
+        android:pathData="M96,66l0,12"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round" />
+
+    <!-- Speedometer center dot -->
+    <path
+        android:pathData="M96,70 m-3,0 a 3,3 0 1,1 6,0 a 3,3 0 1,1 -6,0"
+        android:fillColor="#FFFFFF" />
+</vector>
+
+
+
